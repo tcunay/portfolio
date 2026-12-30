@@ -1,7 +1,7 @@
 const translations = {
   ru: {
     metaTitle: "Геворг Гулканян - Senior Unity Developer",
-    metaDescription: "Геворг Гулканян - Senior Unity Developer. Архитектура, оптимизация, клиент-серверные игры и техническое лидерство.",
+    metaDescription: "Геворг Гулканян — Senior Unity Developer и CEO Armatic Play. Геймдизайн, визуальный стиль, архитектура и разработка игр от прототипа до релиза.",
     navProjects: "Проекты",
     navExperience: "Опыт",
     navSkills: "Навыки",
@@ -21,8 +21,8 @@ const translations = {
     openWildAria: "Открыть игровой экран Wild Fruits",
     openYahtzeeAria: "Открыть игровой экран Yahtzee",
     openSolitaireAria: "Открыть игровой экран Solitaire",
-    galleryDialogAria: "Просмотр изображения",
-    closeGalleryAria: "Закрыть изображение",
+    galleryDialogAria: "Просмотр изображений и видео",
+    closeGalleryAria: "Закрыть просмотр",
     lightboxPrevAria: "Предыдущий материал",
     lightboxNextAria: "Следующий материал",
     project2LinkAria: "Открыть Fantasy Hearts в Steam",
@@ -43,18 +43,39 @@ const translations = {
     openAltMissionAria: "Открыть городскую миссию ALT CITY",
     openAltShootoutAria: "Открыть экран перестрелки ALT CITY",
     openAltGarageAria: "Открыть экран тюнинга автомобиля ALT CITY",
-    skillsAria: "Технические навыки",
+    skillsAria: "Профессиональные навыки",
     writeMe: "Написать",
     firstName: "Геворг",
     lastName: "Гулканян",
-    heroSummary: "Довожу проекты от идеи до релиза и ответственно отношусь к качеству результата на каждом этапе разработки.",
+    heroSummary: "Я — CEO студии Armatic Play. Решаю, какие игры запускать в разработку. Сам придумываю механики, проектирую интерфейсы и пишу код.",
     viewProjects: "Смотреть проекты",
     portraitAlt: "Геворг Гулканян",
     statExperience: "лет коммерческой разработки",
     statFromScratch: "запуск продуктов с нуля",
     projectsTitle: "Избранные проекты",
-    projectsLead: "Коммерческие продукты, где я отвечал за архитектуру, разработку и техническое качество.",
+    projectsLead: "Игры моей студии и проекты, над которыми я работал как Unity-разработчик и технический руководитель.",
     present: "сейчас",
+    armaticDates: "Октябрь 2026 — сейчас",
+    armaticDescription: "Отвечаю за геймдизайн, игровую математику и визуальный стиль игр студии. Выпустил Twin Lock и Midnight Chimes на Stake.",
+    armaticStake: "Armatic Play на Stake",
+    armaticStakeUrl: "https://stake.com/ru/casino/group/armatic-play",
+    armaticLinkAria: "Открыть профиль Armatic Play в Engine Insights",
+    armaticGalleryAria: "Игры Armatic Play",
+    studio: "Своя студия",
+    armaticExperience: "Отбираю идеи для прототипов и планирую релизы. Придумываю правила, настраиваю баланс и разрабатываю интерфейсы для компьютеров и телефонов. Отвечаю за анимацию и звук, интеграцию со Stake Engine, тестирование и публикацию игр.",
+    skillsGames: "Дизайн и выпуск игр",
+    gameDesign: "Геймдизайн",
+    gameMath: "Игровая математика",
+    artDirection: "Арт-дирекшн",
+    releasePlanning: "Планирование релизов",
+    twinLockVideoAria: "Открыть обычный раунд Twin Lock с вращением куба",
+    twinLockDesign: "Перенёс механику «три в ряд» на 3D-куб. Робот поворачивает его, а совпадения на передней грани запускают каскады.",
+    midnightChimesVideoAria: "Открыть раунд Midnight Chimes с заморозкой столбца",
+    midnightChimesDesign: "Сбалансировал кубы 4×4 и 5×5. Для каждого размера предусмотрел три уровня волатильности.",
+    royalChessVideoAria: "Открыть превращение пешки и ход золотого коня в Royal Chess",
+    royalChessDesign: "Совместил слоты с шахматами. Пешка превращается в золотого коня, а игрок выбирает его следующий ход.",
+    swarmVideoAria: "Открыть бонусный режим «Пульсар» в SWARM",
+    swarmDesign: "Разработал бонусный режим «Пульсар». Когда пилот открывает последнюю из девяти линз, все линзы переворачиваются и показывают удвоенные значения.",
     project1Team: "Команда: 9 разработчиков",
     project2Team: "Команда: 3 разработчика",
     project3Team: "Команда: 3 разработчика",
@@ -100,7 +121,7 @@ const translations = {
     altShootoutAlt: "Перестрелка в ALT CITY Online",
     altGarageAlt: "Тюнинг автомобиля в ALT CITY Online",
     experienceTitle: "Опыт работы",
-    experienceLead: "Рост от продуктовой разработки до технического лидерства и ответственности за архитектуру.",
+    experienceLead: "Начинал как Unity-разработчик, затем стал техлидом. Сейчас совмещаю разработку игр с управлением собственной студией.",
     experience1Dates: "Август 2022 - сейчас",
     experience1Duration: "4 года",
     experience1Text: "Разработка продукта с нуля, архитектура, координация команды, code review, оптимизация, шейдеры и нативные плагины.",
@@ -125,7 +146,7 @@ const translations = {
   },
   en: {
     metaTitle: "Gevorg Gulkanyan - Senior Unity Developer",
-    metaDescription: "Gevorg Gulkanyan - Senior Unity Developer focused on architecture, performance, multiplayer games, and technical leadership.",
+    metaDescription: "Gevorg Gulkanyan, Senior Unity Developer and CEO of Armatic Play. Game design, art direction, software architecture and development from prototype to launch.",
     navProjects: "Projects",
     navExperience: "Experience",
     navSkills: "Skills",
@@ -145,8 +166,8 @@ const translations = {
     openWildAria: "Open the Wild Fruits gameplay screen",
     openYahtzeeAria: "Open the Yahtzee gameplay screen",
     openSolitaireAria: "Open the Solitaire gameplay screen",
-    galleryDialogAria: "Image viewer",
-    closeGalleryAria: "Close image",
+    galleryDialogAria: "Image and video viewer",
+    closeGalleryAria: "Close viewer",
     lightboxPrevAria: "Previous media",
     lightboxNextAria: "Next media",
     project2LinkAria: "Open Fantasy Hearts on Steam",
@@ -167,18 +188,39 @@ const translations = {
     openAltMissionAria: "Open the ALT CITY city mission screen",
     openAltShootoutAria: "Open the ALT CITY shootout screen",
     openAltGarageAria: "Open the ALT CITY car customization screen",
-    skillsAria: "Technical skills",
+    skillsAria: "Professional skills",
     writeMe: "Message me",
     firstName: "Gevorg",
     lastName: "Gulkanyan",
-    heroSummary: "I take projects from idea to release and take responsibility for the quality of the result at every stage of development.",
+    heroSummary: "As CEO of Armatic Play, I decide which games we build. I also design the mechanics and interfaces and write the code.",
     viewProjects: "View projects",
     portraitAlt: "Gevorg Gulkanyan",
     statExperience: "years in commercial development",
     statFromScratch: "products built from scratch",
     projectsTitle: "Selected projects",
-    projectsLead: "Commercial products where I owned architecture, development, and technical quality.",
+    projectsLead: "Games from my studio and projects I worked on as a Unity developer and technical lead.",
     present: "present",
+    armaticDates: "October 2026 – present",
+    armaticDescription: "At Armatic Play, I lead game design, build the mathematical models and set the visual direction. I shipped Twin Lock and Midnight Chimes on Stake.",
+    armaticStake: "Armatic Play on Stake",
+    armaticStakeUrl: "https://stake.com/casino/group/armatic-play",
+    armaticLinkAria: "View Armatic Play on Engine Insights",
+    armaticGalleryAria: "Armatic Play games",
+    studio: "Independent studio",
+    armaticExperience: "I choose which concepts to prototype and plan releases. I design the rules, balance the games, build desktop and mobile interfaces, and fine-tune animation and sound. I also handle Stake Engine integration, testing and publishing.",
+    skillsGames: "Game design and production",
+    gameDesign: "Game design",
+    gameMath: "Game math",
+    artDirection: "Art direction",
+    releasePlanning: "Release planning",
+    twinLockVideoAria: "View a regular Twin Lock round with the rotating cube",
+    twinLockDesign: "I brought match-three gameplay to a 3D cube. A robot turns the cube, and matches on the front face trigger cascades.",
+    midnightChimesVideoAria: "View the frozen column mechanic in Midnight Chimes",
+    midnightChimesDesign: "I balanced the 4×4 and 5×5 cubes, giving players a choice of three volatility levels for each size.",
+    royalChessVideoAria: "Watch a pawn become a golden knight and jump in Royal Chess",
+    royalChessDesign: "I combined slot mechanics with chess. A pawn turns into a golden knight, and the player chooses its next move.",
+    swarmVideoAria: "View the Pulsar bonus round in SWARM",
+    swarmDesign: "I designed the Pulsar bonus round. When the pilot unlocks the last of nine lenses, they all flip over to reveal doubled values.",
     project1Team: "Team: 9 developers",
     project2Team: "Team: 3 developers",
     project3Team: "Team: 3 developers",
@@ -224,7 +266,7 @@ const translations = {
     altShootoutAlt: "Shootout in ALT CITY Online",
     altGarageAlt: "Car customization in ALT CITY Online",
     experienceTitle: "Experience",
-    experienceLead: "A path from product development to technical leadership and ownership of architecture.",
+    experienceLead: "I started as a Unity developer, went on to lead a development team and now run my own game studio.",
     experience1Dates: "August 2022 - present",
     experience1Duration: "4 years",
     experience1Text: "Product development from scratch, architecture, team coordination, code review, optimization, shaders, and native plugins.",
@@ -262,6 +304,7 @@ function setLanguage(language) {
   document.documentElement.lang = selectedLanguage;
   document.title = dictionary.metaTitle;
   descriptionMeta?.setAttribute("content", dictionary.metaDescription);
+  document.querySelector(".studio-link")?.setAttribute("href", dictionary.armaticStakeUrl);
 
   translatableElements.forEach((element) => {
     const key = element.dataset.i18n;
@@ -395,6 +438,7 @@ galleryShots.forEach((shot) => {
     updateLightboxNavigation();
     document.body.classList.add("lightbox-open");
     lightbox.showModal();
+    updateVideoPreviews();
   });
 });
 
@@ -416,6 +460,7 @@ lightbox?.addEventListener("click", (event) => {
 });
 lightbox?.addEventListener("close", () => {
   document.body.classList.remove("lightbox-open");
+  updateVideoPreviews();
   activeGalleryShots = [];
   activeShotIndex = -1;
   if (lightboxImage) lightboxImage.src = "";
@@ -428,31 +473,44 @@ lightbox?.addEventListener("close", () => {
 });
 
 const galleryVideos = document.querySelectorAll(".gallery-video");
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const visibleVideos = new Set();
 
-if (prefersReducedMotion) {
-  galleryVideos.forEach((video) => video.pause());
-} else if ("IntersectionObserver" in window) {
+function updateVideoPreviews() {
+  const canPlay = !reducedMotion.matches && !document.hidden && !lightbox?.open;
+  galleryVideos.forEach((video) => {
+    if (canPlay && visibleVideos.has(video)) {
+      if (video.paused) video.play().catch(() => {});
+    } else {
+      video.pause();
+    }
+  });
+}
+
+if ("IntersectionObserver" in window) {
   const videoObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        const video = entry.target;
-        if (entry.isIntersecting) {
-          video.play().catch(() => {});
-        } else {
-          video.pause();
-        }
+        if (entry.intersectionRatio >= 0.25) visibleVideos.add(entry.target);
+        else visibleVideos.delete(entry.target);
       });
+      updateVideoPreviews();
     },
     { threshold: 0.25 },
   );
 
   galleryVideos.forEach((video) => videoObserver.observe(video));
+} else {
+  galleryVideos.forEach((video) => visibleVideos.add(video));
+  updateVideoPreviews();
 }
+
+document.addEventListener("visibilitychange", updateVideoPreviews);
+reducedMotion.addEventListener("change", updateVideoPreviews);
 
 const revealElements = document.querySelectorAll(".reveal");
 
-if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+if ("IntersectionObserver" in window && !reducedMotion.matches) {
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {

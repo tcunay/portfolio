@@ -458,6 +458,7 @@ img {
   opacity: 0.07;
 }
 
+.project-card--armatic { --project-color: var(--peach); }
 .project-card--lime { --project-color: var(--lime); }
 .project-card--violet { --project-color: var(--violet); }
 .project-card--coral { --project-color: var(--coral); }
@@ -568,6 +569,29 @@ img {
   text-transform: uppercase;
 }
 
+.studio-resources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+
+.studio-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  color: var(--project-color);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.studio-link:hover,
+.studio-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .project-action a {
   display: grid;
   width: 52px;
@@ -615,6 +639,44 @@ img {
   right: 0;
   display: flex;
   gap: 7px;
+}
+
+.project-card--armatic .project-gallery {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 22px;
+  padding: 0;
+  overflow: visible;
+}
+
+.game-example .gallery-shot {
+  display: block;
+  width: 100%;
+}
+
+.game-example .gallery-shot::before {
+  content: none;
+}
+
+.game-example .gallery-shot video {
+  object-fit: contain;
+}
+
+.game-example .gallery-shot:hover video {
+  transform: none;
+}
+
+.game-example h4 {
+  margin: 14px 0 0;
+  font: 500 16px/1.4 var(--display);
+  letter-spacing: -0.02em;
+}
+
+.game-example p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
 }
 
 .gallery-nav {
@@ -685,6 +747,10 @@ img {
   isolation: isolate;
   flex: 0 0 clamp(220px, 24vw, 290px);
   scroll-snap-align: start;
+}
+
+.project-gallery--gameplay .gallery-shot {
+  flex-basis: min(88%, clamp(280px, 31vw, 366px));
 }
 
 .gallery-shot::before {
@@ -1044,6 +1110,7 @@ body.lightbox-open {
 .skill-group:nth-child(2) { --skill-color: var(--coral); }
 .skill-group:nth-child(3) { --skill-color: var(--blue); }
 .skill-group:nth-child(4) { --skill-color: var(--violet); }
+.skill-group--games { --skill-color: var(--peach); grid-column: 1 / -1; }
 
 .skill-group h3 {
   margin: 0 0 14px;
@@ -1251,6 +1318,9 @@ body.lightbox-open {
   .project-card { grid-template-columns: 46px minmax(0, 1fr); gap: 18px; padding: 34px 16px; }
   .project-action { grid-column: 2; }
   .project-action a { width: 44px; height: 44px; }
+  .project-card--armatic .project-gallery { grid-template-columns: minmax(0, 1fr); }
+  .project-card--armatic .project-action { position: absolute; top: 26px; right: 16px; }
+  .project-card--armatic .project-meta { flex-wrap: wrap; padding-right: 48px; }
   .project-gallery-shell { grid-column: 1 / -1; margin-top: 14px; }
   .project-achievements { grid-template-columns: 1fr; }
   .gallery-caption strong { font-size: 15px; }
@@ -1286,6 +1356,8 @@ body.lightbox-open {
   .project-gallery-shell { grid-column: 1; }
   .project-meta { align-items: flex-start; flex-direction: column; gap: 4px; }
   .project-meta span + span::before { display: none; }
+  .project-card--armatic .project-meta { flex-direction: row; gap: 8px; padding: 0; letter-spacing: 0.05em; }
+  .project-card--armatic .project-meta span + span::before { display: inline; margin-right: 8px; }
   .contact-actions { flex-direction: column; }
   .contact-actions a { justify-content: space-between; }
 }
